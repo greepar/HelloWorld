@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloWorld", "HelloWorld\HelloWorld.csproj", "{69B17D19-4CAA-46F3-A995-26E48C3D58CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{69B17D19-4CAA-46F3-A995-26E48C3D58CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69B17D19-4CAA-46F3-A995-26E48C3D58CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69B17D19-4CAA-46F3-A995-26E48C3D58CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69B17D19-4CAA-46F3-A995-26E48C3D58CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
